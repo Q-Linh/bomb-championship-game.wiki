@@ -1,0 +1,3 @@
+Welcome to the bomb-championship-game wiki!
+
+Bomb Championship is a classic bomb laying game in which the players need to eliminate each other by laying their bombs. The bombs will appear randomly on the screen and the players have to pick up and store these bombs in the inventory and lay them on the field. The bomb that is laid will explode after a specific amount of time and the player who is in the range of the explosion will be eliminated. 
